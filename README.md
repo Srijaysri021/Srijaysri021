@@ -1,68 +1,76 @@
-# Hi there, I'm Sridhar 👋
+<div align="center">
 
-### Python Developer | Generative AI Learner
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:8A2BE2&height=220&section=header&text=SRIDHAR&fontSize=65&fontColor=FFFFFF&animation=fadeIn"/>
 
-> Turning curiosity into code and challenges into progress.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Aspiring+Python+Developer;Generative+AI+Learner;RAG+Application+Developer;Learning+Today+Building+Tomorrow"/>
 
-## 🚀 About Me
+</div>
+
+## 👨‍💻 About Me
 
 - 🎓 BBA Graduate
-- 🐍 Learning Python Development
-- 🤖 Exploring Generative AI
-- 📚 Completed a RAG Project
-- 💻 Building real-world applications
-- 🎯 Aspiring IT Professional
+- 🐍 Aspiring Python Developer
+- 🤖 Generative AI Enthusiast
+- 🚀 Completed a RAG Project
+- 💻 Passionate about AI Applications
+- 🎯 Seeking Entry-Level IT Opportunities
 
-## 🛠️ Technical Skills
+## ⚡ Technical Skills
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,github,vscode&theme=dark"/>
+</p>
 
-![Generative AI](https://img.shields.io/badge/Generative_AI-7B2CBF?style=for-the-badge)
+<p align="center">
+<img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-7B2CBF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+</p>
 
-![RAG](https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge)
+## 🚀 Featured Project
 
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+### ULTRON | AI Document Research
 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+An AI-powered Retrieval-Augmented Generation application.
 
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+- Document Upload
+- Intelligent Question Answering
+- Relevant Document Retrieval
+- Source-Based Responses
+- Interactive Streamlit Interface
 
-## 📂 Featured Project
+**Technology:** Python | RAG | Generative AI | Streamlit
 
-### ULTRON — AI Document Research Assistant
-
-A Retrieval-Augmented Generation (RAG) application
-that allows users to upload documents, ask questions,
-and retrieve answers from relevant document passages.
-
-## 🌱 Currently Learning
+## 📚 Currently Learning
 
 - Advanced Python
-- SQL & Databases
-- Large Language Models
+- SQL and MySQL
 - Prompt Engineering
+- Large Language Models
 - AI Application Development
 
-## 💡 My Developer Mindset
+## 📊 GitHub Statistics
 
-"Every error is a lesson.
-Every project is progress.
-Every line of code builds my future."
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Srijaysri021&show_icons=true&theme=tokyonight"/>
+
+<img src="https://streak-stats.demolab.com?user=Srijaysri021&theme=tokyonight"/>
+
+</div>
+
+## 🌐 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-Srijaysri021-8A2BE2?style=for-the-badge&logo=github)](https://github.com/Srijaysri021)
 
 ---
-⭐ Learning Today. Building Tomorrow.
 
-<!--
-**Srijaysri021/Srijaysri021** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+### Every Error Is a Lesson. Every Project Is Progress.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Learning Today | Building Tomorrow**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:8A2BE2&height=120&section=footer"/>
+
+</div>
