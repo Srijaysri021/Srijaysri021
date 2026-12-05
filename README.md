@@ -1,76 +1,194 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:8A2BE2&height=220&section=header&text=SRIDHAR&fontSize=65&fontColor=FFFFFF&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:581C87,100:9333EA&height=240&section=header&text=SRIDHAR&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20%7C%20Generative%20AI%20%7C%20Data%20Analytics&descAlignY=60&descSize=16"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Aspiring+Python+Developer;Generative+AI+Learner;RAG+Application+Developer;Learning+Today+Building+Tomorrow"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=700&lines=Aspiring+Python+Developer;Generative+AI+Enthusiast;RAG+Application+Developer;Data+Analytics+Learner;Learn.+Build.+Evolve."/>
 
-</div>
+<br/>
 
-## 👨‍💻 About Me
-
-- 🎓 BBA Graduate
-- 🐍 Aspiring Python Developer
-- 🤖 Generative AI Enthusiast
-- 🚀 Completed a RAG Project
-- 💻 Passionate about AI Applications
-- 🎯 Seeking Entry-Level IT Opportunities
-
-## ⚡ Technical Skills
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,github,vscode&theme=dark"/>
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-7B2CBF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-</p>
-
-## 🚀 Featured Project
-
-### ULTRON | AI Document Research
-
-An AI-powered Retrieval-Augmented Generation application.
-
-- Document Upload
-- Intelligent Question Answering
-- Relevant Document Retrieval
-- Source-Based Responses
-- Interactive Streamlit Interface
-
-**Technology:** Python | RAG | Generative AI | Streamlit
-
-## 📚 Currently Learning
-
-- Advanced Python
-- SQL and MySQL
-- Prompt Engineering
-- Large Language Models
-- AI Application Development
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Srijaysri021&show_icons=true&theme=tokyonight"/>
-
-<img src="https://streak-stats.demolab.com?user=Srijaysri021&theme=tokyonight"/>
+![Profile Views](https://komarev.com/ghpvc/?username=Srijaysri021&color=blueviolet&style=for-the-badge)
 
 </div>
-
-## 🌐 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-Srijaysri021-8A2BE2?style=for-the-badge&logo=github)](https://github.com/Srijaysri021)
 
 ---
 
+## 01 | About Me
+
+```python
+class Developer:
+    name = "Sridhar"
+    education = "BBA Graduate"
+    focus = [
+        "Python Development",
+        "Generative AI",
+        "Data Analytics"
+    ]
+    project = "ULTRON - RAG Application"
+    goal = "Entry-Level IT Opportunities"
+    mindset = "Learn. Build. Evolve."
+```
+
+I am an aspiring developer passionate about building intelligent applications, exploring Generative AI, and transforming data into meaningful insights.
+
+---
+
+## 02 | Technical Arsenal
+
+### Programming & Database
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,mysql&theme=dark"/>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/SQL-7C3AED?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
+
+### Development Tools
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge"/>
+</p>
+
+### Generative AI & Frameworks
+
+<p align="center">
+<img src="https://img.shields.io/badge/Generative_AI-9333EA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LM_Studio-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-581C87?style=for-the-badge"/>
+</p>
+
+---
+
+## 03 | Currently Learning
+
+### Data Analytics & Business Intelligence
+
+<p align="center">
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+</p>
+
+| Learning Area | Focus |
+| :--- | :--- |
+| Power BI | Interactive Dashboards |
+| Tableau | Data Visualization |
+| Microsoft Excel | Data Analysis and Reporting |
+| Python | Advanced Programming |
+| SQL & MySQL | Database Queries |
+| Data Analytics | Data Cleaning and Insights |
+| Generative AI | LLM and RAG Applications |
+
+---
+
+## 04 | Featured Project
+
 <div align="center">
 
-### Every Error Is a Lesson. Every Project Is Progress.
+# ULTRON
 
-**Learning Today | Building Tomorrow**
+### AI Document Research Assistant
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:8A2BE2&height=120&section=footer"/>
+![Status](https://img.shields.io/badge/PROJECT-COMPLETED-22C55E?style=for-the-badge)
+![Type](https://img.shields.io/badge/TYPE-RAG_APPLICATION-9333EA?style=for-the-badge)
+
+</div>
+
+ULTRON is a Retrieval-Augmented Generation application designed to help users interact with documents through AI-powered question answering.
+
+### Key Features
+
+- Document Upload and Indexing
+- Intelligent Question Answering
+- Relevant Document Retrieval
+- Source-Based AI Responses
+- Interactive Streamlit Interface
+
+### Application Workflow
+
+```mermaid
+graph LR
+    A[Document Upload] --> B[Document Indexing]
+    B --> C[Retrieval]
+    Q[User Question] --> C
+    C --> D[LLM]
+    Q --> D
+    D --> E[AI Answer]
+    style A fill:#581C87,color:#fff
+    style B fill:#6D28D9,color:#fff
+    style C fill:#7C3AED,color:#fff
+    style Q fill:#581C87,color:#fff
+    style D fill:#9333EA,color:#fff
+    style E fill:#581C87,color:#fff
+```
+
+**Technology Stack**
+
+Python | Streamlit | Generative AI | RAG | LLM
+
+---
+
+## 05 | GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Srijaysri021&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srijaysri021&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Srijaysri021&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 06 | Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Srijaysri021&bg_color=0d1117&color=c084fc&line=9333ea&point=ffffff&area=true&hide_border=true"/>
+
+</div>
+
+---
+
+## 07 | Developer Philosophy
+
+<div align="center">
+
+### From Data to Insights.
+### From Code to Intelligence.
+
+> Every error is a lesson.
+> Every challenge is an opportunity.
+> Every project is a step toward my future.
+
+</div>
+
+---
+
+## 08 | Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/Srijaysri021">
+<img src="https://img.shields.io/badge/GitHub-Srijaysri021-9333EA?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+### LEARN • BUILD • EVOLVE
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:581C87,100:9333EA&height=130&section=footer"/>
 
 </div>
