@@ -1,76 +1,101 @@
-<div align="center">
+Create a premium, unique, professional GitHub Profile README.md for my developer portfolio.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:8A2BE2&height=220&section=header&text=SRIDHAR&fontSize=65&fontColor=FFFFFF&animation=fadeIn"/>
+Personal Information
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Aspiring+Python+Developer;Generative+AI+Learner;RAG+Application+Developer;Learning+Today+Building+Tomorrow"/>
+- Name: Sridhar
+- GitHub Username: Srijaysri021
+- Education: BBA Graduate
+- Career Focus: Python Development, Generative AI and Data Analytics
+- Career Goal: Entry-Level IT Opportunities
 
-</div>
+Design Requirements
 
-## 👨‍💻 About Me
+- Premium Black and Purple colour theme
+- Modern AI-inspired animated header banner
+- Animated typing introduction
+- Professional typography
+- Properly aligned technology icons
+- Colourful skill badges
+- Clean section dividers
+- Responsive layout
+- Professional animated footer
 
-- 🎓 BBA Graduate
-- 🐍 Aspiring Python Developer
-- 🤖 Generative AI Enthusiast
-- 🚀 Completed a RAG Project
-- 💻 Passionate about AI Applications
-- 🎯 Seeking Entry-Level IT Opportunities
+Technical Skills
 
-## ⚡ Technical Skills
+Programming and Database:
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,github,vscode&theme=dark"/>
-</p>
+- Python
+- SQL
+- MySQL
 
-<p align="center">
-<img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-7B2CBF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-</p>
+Development Tools:
 
-## 🚀 Featured Project
+- Git
+- GitHub
+- Visual Studio Code
 
-### ULTRON | AI Document Research
+Generative AI and Frameworks:
 
-An AI-powered Retrieval-Augmented Generation application.
+- Generative AI
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- LM Studio
+- Streamlit
+- Prompt Engineering
+
+Currently Learning
+
+Data Analytics and Business Intelligence:
+
+- Microsoft Power BI
+- Tableau
+- Microsoft Excel
+- Advanced Python
+- Advanced SQL
+- Data Cleaning
+- Data Analysis
+- Data Visualization
+- Interactive Dashboard Development
+
+Display Power BI, Tableau and Excel using their official technology icons in a separate Currently Learning section. Do not represent learning-stage skills as expert-level skills.
+
+Featured Project
+
+Project Name: ULTRON — AI Document Research Assistant
+
+Project Type: Retrieval-Augmented Generation (RAG)
+
+Project Features:
 
 - Document Upload
-- Intelligent Question Answering
-- Relevant Document Retrieval
+- AI-powered Question Answering
+- Document Retrieval
 - Source-Based Responses
 - Interactive Streamlit Interface
 
-**Technology:** Python | RAG | Generative AI | Streamlit
+GitHub Profile Statistics
 
-## 📚 Currently Learning
+- GitHub Statistics Card
+- Contribution Streak
+- Most Used Languages
+- Animated Contribution Activity Graph
+- Profile Visitor Counter
 
-- Advanced Python
-- SQL and MySQL
-- Prompt Engineering
-- Large Language Models
-- AI Application Development
+Additional Requirements
 
-## 📊 GitHub Statistics
+- Include a professional About Me section.
+- Include a separate Data Analytics and Business Intelligence section.
+- Include a featured project showcase.
+- Use GitHub-compatible Markdown and HTML.
+- Use Shields.io and Skill Icons where appropriate.
+- Use official technology logos.
+- Avoid fake experience, certifications and skill percentages.
+- Do not invent project URLs or contact details.
+- Make the profile attractive to IT recruiters.
+- Ensure all GitHub statistics use my actual username: Srijaysri021.
 
-<div align="center">
+Personal Quote
 
-<img src="https://github-readme-stats.vercel.app/api?username=Srijaysri021&show_icons=true&theme=tokyonight"/>
+"From Data to Insights. From Code to Intelligence. Building My Future, One Project at a Time."
 
-<img src="https://streak-stats.demolab.com?user=Srijaysri021&theme=tokyonight"/>
-
-</div>
-
-## 🌐 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-Srijaysri021-8A2BE2?style=for-the-badge&logo=github)](https://github.com/Srijaysri021)
-
----
-
-<div align="center">
-
-### Every Error Is a Lesson. Every Project Is Progress.
-
-**Learning Today | Building Tomorrow**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:8A2BE2&height=120&section=footer"/>
-
-</div>
+Generate the complete, ready-to-paste README.md source code in a single code block. Do not provide incomplete snippets or placeholders.
