@@ -108,61 +108,6 @@ I am an aspiring developer passionate about building intelligent applications, e
 
 ULTRON is a Retrieval-Augmented Generation application designed to help users interact with documents through AI-powered question answering.
 
----
-
-<div align="center">
-
-## RETAIL SALES ANALYSIS
-
-### Interactive Business Intelligence Dashboard
-
-![Status](https://img.shields.io/badge/PROJECT-COMPLETED-2EA44F?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/TYPE-POWER_BI-8B5CF6?style=for-the-badge)
-
-</div>
-
-An interactive Power BI dashboard designed to analyze retail sales, profitability, regional performance and payment trends across 2024–2025.
-
-### Key Features
-
-- Interactive Business Intelligence Dashboard
-- Monthly Sales Performance Analysis
-- Regional Sales Distribution
-- Product Profitability Analysis
-- Dynamic Category, Region and Date Filters
-- DAX Measures and KPI Visualization
-
-### Business Performance Overview
-
-| Key Metrics | Results |
-|---|---:|
-| Total Sales | 40.62M |
-| Total Profit | 8.19M |
-| Total Orders | 1,500 |
-| Profit Margin | 20.15% |
-| Total Quantity | 4,620 |
-| Average Order Value | 27.08K |
-
-### Dashboard Preview
-
-![Retail Sales Dashboard](https://raw.githubusercontent.com/Srijaysri021/Retail-Sales-Analysis/main/Screenshot%202026-12-07%20221057.png)
-
-### Technologies Used
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-8B5CF6?style=for-the-badge)
-![Data Analytics](https://img.shields.io/badge/Data_Analytics-202030?style=for-the-badge)
-
-<div align="center">
-
-[![View Project](https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github)](https://github.com/Srijaysri021/Retail-Sales-Analysis)
-
-</div>
-
----
-
-
-
 ### Key Features
 
 - Document Upload and Indexing
@@ -247,11 +192,3 @@ Python | Streamlit | Generative AI | RAG | LLM
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:581C87,100:9333EA&height=130&section=footer"/>
 
 </div>
-
----
-
-## 🤝 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/sridhar021)
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srijay021@gmail.com)
