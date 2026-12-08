@@ -138,7 +138,7 @@ graph LR
 
 Python | Streamlit | Generative AI | RAG | LLM
 
-[![View GitHub Project](https://img.shields.io/badge/View-GitHub_Project-181717?style=for-the-badge&logo=github)](YOUR_ULTRON_REPOSITORY_URL)
+[![View GitHub Project](https://img.shields.io/badge/View-GitHub_Project-181717?style=for-the-badge&logo=github)](https://ultroon.streamlit.app/)
 
 ---
 
