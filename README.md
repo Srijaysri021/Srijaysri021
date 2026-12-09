@@ -216,14 +216,14 @@ An interactive Power BI dashboard designed to analyze retail sales, profitabilit
 ## 06 | Contribution Activity
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/9333ea/Srijaysri021" width="100%" alt="GitHub Contribution Calendar"/>
+  <img src="https://raw.githubusercontent.com/Srijaysri021/Srijaysri021/output/github-snake.svg" width="100%" alt="Contribution Snake"/>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Srijaysri021">
-    <img src="https://img.shields.io/badge/VIEW%20GITHUB%20ACTIVITY-9333EA?style=for-the-badge&logo=github"/>
-  </a>
-</p>
+<h4 align="center">
+  CODE • COMMIT • CONTRIBUTE
+</h4>
+
+---
 
 ---
 ## 07 | Developer Philosophy
