@@ -1,4 +1,4 @@
-i<div align="center">
+<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:581C87,100:9333EA&height=240&section=header&text=SRIDHAR&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20%7C%20Generative%20AI%20%7C%20Data%20Analytics&descAlignY=60&descSize=16"/>
 
