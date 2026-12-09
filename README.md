@@ -207,28 +207,25 @@ An interactive Power BI dashboard designed to analyze retail sales, profitabilit
 
 ## 05 | GitHub Statistics
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Srijaysri021&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srijaysri021&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Srijaysri021&theme=tokyonight&hide_border=true"/>
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Srijaysri021&theme=dark&hide_border=true&ring=9333EA&fire=C084FC&currStreakLabel=C084FC" width="90%" alt="GitHub Streak"/>
+</p>
 
 ---
 
 ## 06 | Contribution Activity
 
-<div align="center">
+<p align="center">
+  <img src="https://ghchart.rshah.org/9333ea/Srijaysri021" width="100%" alt="GitHub Contribution Calendar"/>
+</p>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Srijaysri021&bg_color=0d1117&color=c084fc&line=9333ea&point=ffffff&area=true&hide_border=true"/>
-
-</div>
+<p align="center">
+  <a href="https://github.com/Srijaysri021">
+    <img src="https://img.shields.io/badge/VIEW%20GITHUB%20ACTIVITY-9333EA?style=for-the-badge&logo=github"/>
+  </a>
+</p>
 
 ---
-
 ## 07 | Developer Philosophy
 
 <div align="center">
