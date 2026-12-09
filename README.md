@@ -105,7 +105,6 @@ I am an aspiring developer passionate about building intelligent applications, e
 ![Type](https://img.shields.io/badge/TYPE-RAG_APPLICATION-9333EA?style=for-the-badge)
 
 </div>
-## 🤖 ULTRON – 3D RAG AI Assistant
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Srijaysri021/ULTRON-Project/main/ULTRON%20-demo.gif" width="100%" alt="ULTRON 3D Demo"/>
