@@ -205,6 +205,36 @@ An interactive Power BI dashboard designed to analyze retail sales, profitabilit
 
 ---
 
+## Linear Regression vs Ridge Regression
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECT%20COMPLETED-238636?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/MACHINE%20LEARNING-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
+
+Machine Learning project comparing Linear Regression and Ridge Regression for salary prediction using L2 regularization.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Srijaysri021/linear-ridge/main/output.png" width="85%" alt="Regression Comparison"/>
+</p>
+
+**Tech Stack:** Python | Scikit-learn | Matplotlib
+
+**Key Features:**
+- Salary Prediction
+- Regression Model Comparison
+- L2 Regularization
+- Data Visualization
+
+<p align="center">
+  <a href="https://github.com/Srijaysri021/linear-ridge">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-8A2BE2?style=for-the-badge&logo=github"/>
+  </a>
+</p>
+
+---
+
 ## 05 | GitHub Statistics
 
 <p align="center">
