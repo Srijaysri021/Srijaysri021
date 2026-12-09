@@ -1,4 +1,4 @@
-<div align="center">
+i<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:581C87,100:9333EA&height=240&section=header&text=SRIDHAR&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20%7C%20Generative%20AI%20%7C%20Data%20Analytics&descAlignY=60&descSize=16"/>
 
@@ -229,6 +229,35 @@ Machine Learning project comparing Linear Regression and Ridge Regression for sa
 
 <p align="center">
   <a href="https://github.com/Srijaysri021/linear-ridge">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-8A2BE2?style=for-the-badge&logo=github"/>
+  </a>
+</p>
+
+---
+
+## Python Quiz Application
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECT%20COMPLETED-238636?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
+
+An interactive Python quiz application featuring multiple-choice questions, answer validation and automatic score calculation.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Srijaysri021/QUIZ--APP/main/Screenshot%202026-10-22%20231708.png" width="85%" alt="Quiz Application Output"/>
+</p>
+
+**Tech Stack:** Python | VS Code | GitHub
+
+**Key Features:**
+- Interactive Quiz
+- Answer Validation
+- Automatic Score Calculation
+- Final Score Display
+
+<p align="center">
+  <a href="https://github.com/Srijaysri021/QUIZ--APP">
     <img src="https://img.shields.io/badge/VIEW%20PROJECT-8A2BE2?style=for-the-badge&logo=github"/>
   </a>
 </p>
