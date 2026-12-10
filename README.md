@@ -57,7 +57,19 @@ I am an aspiring developer passionate about building intelligent applications, e
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge"/>
 </p>
+### Python Frameworks
 
+<p align="center">
+<img src="https://img.shields.io/badge/NiceGUI-7C3AED?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
+
+### Machine Learning
+
+<p align="center">
+<img src="https://img.shields.io/badge/Machine_Learning-9333EA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Linear_Regression-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Ridge_Regression-0891B2?style=for-the-badge"/>
+</p>
 ### Generative AI & Frameworks
 
 <p align="center">
