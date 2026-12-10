@@ -204,6 +204,45 @@ An interactive Power BI dashboard designed to analyze retail sales, profitabilit
 
 ---
 
+<div align="center">
+
+## SRIDHAR.DEV | DEVELOPER PORTFOLIO
+
+### Professional Python Portfolio Website
+
+![Status](https://img.shields.io/badge/PROJECT-COMPLETED-2EA44F?style=for-the-badge)
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NiceGUI](https://img.shields.io/badge/NICEGUI-7C3AED?style=for-the-badge)
+
+</div>
+
+A professional developer portfolio website built using Python and NiceGUI to showcase my technical skills, projects and professional journey.
+
+### Key Features
+
+- Premium Black and Purple UI
+- Developer Profile
+- Technical Skills Showcase
+- Featured Projects
+- Professional Contact Section
+
+### Website Preview
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Srijaysri021/SRIDHAR-PORTFOLIO/main/homepage.png.png" width="100%"/>
+</p>
+
+### Technology Stack
+
+Python | NiceGUI | Git | GitHub
+
+<p align="center">
+  <a href="https://github.com/Srijaysri021/SRIDHAR-PORTFOLIO">
+    <img src="https://img.shields.io/badge/VIEW-GITHUB_PROJECT-181717?style=for-the-badge&logo=github"/>
+  </a>
+</p>
+
+---
 ## Linear Regression vs Ridge Regression
 
 <p align="center">
