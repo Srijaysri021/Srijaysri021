@@ -37,51 +37,53 @@ I am an aspiring developer passionate about building intelligent applications, e
 ### Programming & Database
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,mysql&theme=dark"/>
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/SQL-7C3AED?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://skillicons.dev/icons?i=python" width="55"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=mysql" width="55"/>
+  <br/>
+  <b>Python &nbsp;&nbsp;&nbsp; MySQL / SQL</b>
 </p>
 
 ### Development Tools
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge"/>
+  <img src="https://skillicons.dev/icons?i=git" width="55"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=github" width="55"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=vscode" width="55"/>
+  <br/>
+  <b>Git &nbsp;&nbsp;&nbsp; GitHub &nbsp;&nbsp;&nbsp; VS Code</b>
 </p>
 
 ### Python Frameworks
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NICEGUI-0096FF?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+  <img src="https://skillicons.dev/icons?i=python" width="55"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="55"/>
+  <br/>
+  <b>NiceGUI &nbsp;&nbsp;&nbsp; Streamlit</b>
 </p>
 
 ### Machine Learning
 
 <p align="center">
-<img src="https://img.shields.io/badge/Machine_Learning-9333EA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Linear_Regression-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Ridge_Regression-0891B2?style=for-the-badge"/>
+  <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" width="65"/>
+  <br/>
+  <b>Machine Learning</b>
+  <br/><br/>
+  Linear Regression | Ridge Regression
 </p>
 
 ### Generative AI & Frameworks
 
 <p align="center">
-<img src="https://img.shields.io/badge/Generative_AI-9333EA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLM-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-6D28D9?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LM_Studio-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-581C87?style=for-the-badge"/>
+  <img src="https://img.icons8.com/color/96/artificial-intelligence.png" width="55"/>
+  <br/>
+  <b>Generative AI</b>
+  <br/><br/>
+  LLM | RAG | LM Studio | Prompt Engineering
 </p>
 
 ---
@@ -89,17 +91,27 @@ I am an aspiring developer passionate about building intelligent applications, e
 ### Data Analytics & Visualization
 
 <p align="center">
-  <img src="https://img.shields.io/badge/POWER%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TABLEAU-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+  <img src="https://img.icons8.com/color/96/power-bi.png" width="55"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://img.icons8.com/color/96/tableau-software.png" width="55"/>
+  <br/>
+  <b>Power BI &nbsp;&nbsp;&nbsp; Tableau</b>
 </p>
+
+---
+
+### Cloud & Deployment
 
 ### Cloud & Deployment
 
 <p align="center">
-  <img src="https://img.shields.io/badge/RENDER-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
+  <img src="https://cdn.simpleicons.org/render/46E3B7" width="55"/>
+  <br/>
+  <b>Render</b>
 </p>
 
 ---
+
 ## 03 | Currently Learning
 
 ### Data Analytics & Business Intelligence
