@@ -502,11 +502,40 @@ Every project is a step toward my future.
 
 ## 08 | Connect With Me
 
-<div align="center">
+<p align="center">
 
 <a href="https://github.com/Srijaysri021">
-<img src="https://img.shields.io/badge/GitHub-Srijaysri021-9333EA?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=github" width="55"/>
 </a>
+&nbsp;&nbsp;&nbsp;
+
+<a href="https://www.linkedin.com/in/sridhar021">
+<img src="https://skillicons.dev/icons?i=linkedin" width="55"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+
+<a href="mailto:srijay021@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" width="55"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+
+<a href="https://sridhar-portfolio-ueql.onrender.com">
+<img src="https://img.icons8.com/color/96/domain.png" width="55"/>
+</a>
+
+<br/>
+
+<b>GitHub &nbsp; | &nbsp; LinkedIn &nbsp; | &nbsp; Gmail &nbsp; | &nbsp; Portfolio</b>
+
+</p>
+
+<h3 align="center">
+🟢 OPEN TO WORK & COLLABORATION
+</h3>
+
+<h3 align="center">
+LEARN • BUILD • EVOLVE
+</h3>
 
 ### LEARN • BUILD • EVOLVE
 
