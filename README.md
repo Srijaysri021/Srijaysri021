@@ -102,8 +102,6 @@ I am an aspiring developer passionate about building intelligent applications, e
 
 ### Cloud & Deployment
 
-### Cloud & Deployment
-
 <p align="center">
   <img src="https://cdn.simpleicons.org/render/46E3B7" width="55"/>
   <br/>
