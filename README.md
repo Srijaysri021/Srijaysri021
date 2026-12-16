@@ -215,6 +215,45 @@ An interactive Power BI dashboard designed to analyze retail sales, profitabilit
 </div>
 
 ---
+## 🌦️ SRIDHAR WEATHER
+
+### Real-Time Weather Intelligence Dashboard
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECT-COMPLETED-2EA44F?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NICEGUI-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/RENDER-LIVE-2EA44F?style=for-the-badge"/>
+</p>
+
+A real-time weather intelligence dashboard built using Python, NiceGUI and WeatherAPI.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Srijaysri021/SRIDHAR-WEATHER/main/dashboard.png" width="100%"/>
+</p>
+
+### Key Features
+
+- Real-Time Weather Information
+- Global City Search
+- Weather Forecast
+- Interactive Weather Dashboard
+- WeatherAPI Integration
+- Cloud Deployment
+
+### Technology Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NiceGUI](https://img.shields.io/badge/NiceGUI-7C3AED?style=for-the-badge)
+![WeatherAPI](https://img.shields.io/badge/WeatherAPI-0284C7?style=for-the-badge)
+
+<div align="center">
+
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github)](https://github.com/Srijaysri021/SRIDHAR-WEATHER)
+
+</div>
+
+---
 
 <div align="center">
 
