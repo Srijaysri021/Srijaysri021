@@ -215,6 +215,50 @@ An interactive Power BI dashboard designed to analyze retail sales, profitabilit
 </div>
 
 ---
+
+## 📊 SRIDHAR | Tableau Sales Dashboard
+
+![Status](https://img.shields.io/badge/PROJECT-COMPLETED-238636?style=for-the-badge)
+![Tableau](https://img.shields.io/badge/TABLEAU-ANALYTICS-E97627?style=for-the-badge&logo=tableau)
+
+Interactive business intelligence dashboard designed to analyze sales, profitability, product performance and geographical sales trends.
+
+### Business Performance
+
+| Key Metrics | Value |
+|---|---:|
+| Total Sales | 5,065,601 |
+| Total Profit | 4,964,289 |
+| Total Tax | 101,312 |
+
+### Dashboard Preview
+
+![Tableau Dashboard](https://raw.githubusercontent.com/Srijaysri021/Tableau-Sales-Dashboard/main/Dashboard%201.png)
+
+### Key Features
+
+- Product-wise Sales Analysis
+- City-wise Sales Analysis
+- Yearly Sales Performance
+- Country-wise Sales Visualization
+- Interactive KPI Cards
+
+### Technologies Used
+
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau)
+![Data Analytics](https://img.shields.io/badge/Data_Analytics-8B5CF6?style=for-the-badge)
+![Business Intelligence](https://img.shields.io/badge/Business_Intelligence-202030?style=for-the-badge)
+
+<div align="center">
+
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github)](https://github.com/Srijaysri021/Tableau-Sales-Dashboard)
+
+[![Live Dashboard](https://img.shields.io/badge/LIVE_DASHBOARD-E97627?style=for-the-badge&logo=tableau)](https://public.tableau.com/app/profile/srijay.sri/viz/SridharSalesDashboard/Dashboard1#1)
+
+</div>
+
+---
+
 ## 🌦️ SRIDHAR WEATHER
 
 ### Real-Time Weather Intelligence Dashboard
