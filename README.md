@@ -57,10 +57,12 @@ I am an aspiring developer passionate about building intelligent applications, e
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge"/>
 </p>
+
 ### Python Frameworks
 
 <p align="center">
-<img src="https://img.shields.io/badge/NiceGUI-7C3AED?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NICEGUI-0096FF?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 </p>
 
 ### Machine Learning
@@ -70,6 +72,7 @@ I am an aspiring developer passionate about building intelligent applications, e
 <img src="https://img.shields.io/badge/Linear_Regression-2563EB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Ridge_Regression-0891B2?style=for-the-badge"/>
 </p>
+
 ### Generative AI & Frameworks
 
 <p align="center">
@@ -83,6 +86,20 @@ I am an aspiring developer passionate about building intelligent applications, e
 
 ---
 
+### Data Analytics & Visualization
+
+<p align="center">
+  <img src="https://img.shields.io/badge/POWER%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/TABLEAU-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+</p>
+
+### Cloud & Deployment
+
+<p align="center">
+  <img src="https://img.shields.io/badge/RENDER-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
+</p>
+
+---
 ## 03 | Currently Learning
 
 ### Data Analytics & Business Intelligence
