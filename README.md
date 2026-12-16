@@ -443,20 +443,60 @@ An interactive Python quiz application featuring multiple-choice questions, answ
 </h4>
 
 ---
+## 07 | Developer Mindset
 
----
-## 07 | Developer Philosophy
+<table align="center">
+<tr>
+<td align="center" width="250">
 
-<div align="center">
+💻
 
-### From Data to Insights.
-### From Code to Intelligence.
+**Clean Code**
 
-> Every error is a lesson.
-> Every challenge is an opportunity.
-> Every project is a step toward my future.
+Write. Refine. Improve.
 
-</div>
+</td>
+<td align="center" width="250">
+
+🧠
+
+**Problem Solving**
+
+Think. Analyze. Solve.
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+📚
+
+**Continuous Learning**
+
+Learn. Practice. Evolve.
+
+</td>
+<td align="center">
+
+🚀
+
+**Innovation**
+
+Imagine. Build. Transform.
+
+</td>
+</tr>
+</table>
+
+<h3 align="center">
+From Data to Insights.
+<br/>
+From Code to Intelligence.
+</h3>
+
+<p align="center">
+Every project is a step toward my future.
+</p>
 
 ---
 
