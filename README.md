@@ -365,6 +365,37 @@ Python | NiceGUI | Git | GitHub
 </p>
 
 ---
+
+## 💰 Expense Tracker
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECT-COMPLETED-success?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+</p>
+
+A smart financial management dashboard for tracking income, expenses, savings and monthly financial performance.
+
+### Key Features
+
+- Income and Expense Tracking
+- Interactive Financial Dashboard
+- Category-wise Expense Analysis
+- Monthly Expense Visualization
+- SQLite Database Integration
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Srijaysri021/EXPENSE-TRACKER/main/dashboard.png" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Srijaysri021/EXPENSE-TRACKER">
+    <img src="https://img.shields.io/badge/VIEW-GITHUB_PROJECT-8957E5?style=for-the-badge&logo=github"/>
+  </a>
+</p>
+
+---
+
 ## Linear Regression vs Ridge Regression
 
 <p align="center">
