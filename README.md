@@ -395,7 +395,42 @@ A smart financial management dashboard for tracking income, expenses, savings an
 </p>
 
 ---
+## 📄 AI Resume Analyzer
 
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECT-COMPLETED-success?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+</p>
+
+An intelligent resume analysis and skill matching system built using Python and Streamlit.
+
+### Key Features
+
+- PDF Resume Analysis
+- Job Description Matching
+- Resume Match Score
+- Matched Skills Detection
+- Missing Skills Identification
+- Resume Improvement Suggestions
+- Downloadable Analysis Report
+- Interactive Dashboard
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Srijaysri021/AI-Resume-Analyzer/main/dashboard.png" width="95%"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Srijaysri021/AI-Resume-Analyzer">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://ai-resume-analyzer-fniv.onrender.com">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-7C3AED?style=for-the-badge&logo=render&logoColor=white"/>
+  </a>
+</p>
+
+---
+---
 ## Linear Regression vs Ridge Regression
 
 <p align="center">
