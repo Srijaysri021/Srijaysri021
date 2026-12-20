@@ -44,6 +44,8 @@ I am an aspiring developer passionate about building intelligent applications, e
   <b>Python &nbsp;&nbsp;&nbsp; MySQL / SQL</b>
 </p>
 
+---
+
 ### Development Tools
 
 <p align="center">
@@ -56,6 +58,8 @@ I am an aspiring developer passionate about building intelligent applications, e
   <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" />
 </p>
 
+---
+
 ### Python Frameworks
 
 <p align="center">
@@ -65,6 +69,8 @@ I am an aspiring developer passionate about building intelligent applications, e
   <br/>
   <b>NiceGUI &nbsp;&nbsp;&nbsp; Streamlit</b>
 </p>
+
+---
 
 ### Machine Learning
 
@@ -76,6 +82,8 @@ I am an aspiring developer passionate about building intelligent applications, e
   Linear Regression | Ridge Regression
 </p>
 
+---
+
 ### Generative AI & LLM
 
 <p align="center">
@@ -85,6 +93,15 @@ I am an aspiring developer passionate about building intelligent applications, e
   <img src="https://img.shields.io/badge/Prompt_Engineering-2563EB?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" />
   <img src="https://img.shields.io/badge/LM_Studio-6366F1?style=for-the-badge" />
+</p>
+
+---
+
+### Python Libraries
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyPDF-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
 ---
