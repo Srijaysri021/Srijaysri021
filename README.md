@@ -1,4 +1,4 @@
-<div align="center">
+7<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:581C87,100:9333EA&height=240&section=header&text=SRIDHAR&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20%7C%20Generative%20AI%20%7C%20Data%20Analytics&descAlignY=60&descSize=16"/>
 
@@ -76,14 +76,15 @@ I am an aspiring developer passionate about building intelligent applications, e
   Linear Regression | Ridge Regression
 </p>
 
-### Generative AI & Frameworks
+### Generative AI & LLM
 
 <p align="center">
-  <img src="https://img.icons8.com/color/96/artificial-intelligence.png" width="55"/>
-  <br/>
-  <b>Generative AI</b>
-  <br/><br/>
-  LLM | RAG | LM Studio | Prompt Engineering
+  <img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLM-412991?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-8B5CF6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" />
+  <img src="https://img.shields.io/badge/LM_Studio-6366F1?style=for-the-badge" />
 </p>
 
 ---
