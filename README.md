@@ -86,8 +86,6 @@ I am an aspiring developer passionate about building intelligent applications, e
 
 ### Generative AI & LLM
 
-### Generative AI & LLM
-
 <p align="center">
   <img src="https://cdn.simpleicons.org/huggingface" width="55" />
   &nbsp;&nbsp;&nbsp;
@@ -111,9 +109,18 @@ I am an aspiring developer passionate about building intelligent applications, e
 ### Python Libraries
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyPDF-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://cdn.simpleicons.org/pandas/FFFFFF" width="55" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/python" width="55" />
 </p>
+
+<p align="center">
+  <b>Pandas</b>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <b>PyPDF</b>
+</p>
+
+---
 
 ---
 
