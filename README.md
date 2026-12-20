@@ -47,13 +47,13 @@ I am an aspiring developer passionate about building intelligent applications, e
 ### Development Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git" width="55"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=github" width="55"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=vscode" width="55"/>
-  <br/>
-  <b>Git &nbsp;&nbsp;&nbsp; GitHub &nbsp;&nbsp;&nbsp; VS Code</b>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,jenkins" />
+  <br>
+  <b>Git　 GitHub　 VS Code　 Jenkins</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" />
 </p>
 
 ### Python Frameworks
