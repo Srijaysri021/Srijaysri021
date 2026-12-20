@@ -1,4 +1,4 @@
-7<div align="center">
+<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:581C87,100:9333EA&height=240&section=header&text=SRIDHAR&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20%7C%20Generative%20AI%20%7C%20Data%20Analytics&descAlignY=60&descSize=16"/>
 
@@ -86,14 +86,25 @@ I am an aspiring developer passionate about building intelligent applications, e
 
 ### Generative AI & LLM
 
+### Generative AI & LLM
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLM-412991?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-8B5CF6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Prompt_Engineering-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" />
-  <img src="https://img.shields.io/badge/LM_Studio-6366F1?style=for-the-badge" />
+  <img src="https://cdn.simpleicons.org/huggingface" width="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/langchain" width="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/qdrant" width="55" />
 </p>
+
+<p align="center">
+  <b>Generative AI | LLM | RAG</b>
+</p>
+
+<p align="center">
+  Prompt Engineering | Qdrant | LM Studio
+</p>
+
+---
 
 ---
 
