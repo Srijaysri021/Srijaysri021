@@ -526,6 +526,34 @@ An interactive Python quiz application featuring multiple-choice questions, answ
 
 ---
 
+## 👤 FACE ID – Smart Attendance System
+
+![Status](https://img.shields.io/badge/PROJECT-COMPLETED-2EA44F?style=for-the-badge)
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/OPENCV-DC2626?style=for-the-badge)
+
+AI-powered face recognition and automated attendance tracking system.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Srijaysri021/FACE-ID-Smart-Attendance/main/screenshots/dashboard.png" width="100%"/>
+</p>
+
+### Key Features
+
+- Face Recognition
+- Automated Attendance Tracking
+- Attendance Dashboard
+- SQLite Database
+- Attendance Reports
+
+<p align="center">
+  <a href="https://github.com/Srijaysri021/FACE-ID-Smart-Attendance">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-DC2626?style=for-the-badge&logo=github"/>
+  </a>
+</p>
+
+---
+
 ## 05 | GitHub Statistics
 
 <p align="center">
